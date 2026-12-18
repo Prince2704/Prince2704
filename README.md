@@ -1,9 +1,10 @@
+
 # 👋 Hi, I'm Prince Raj
 
 ### AI/ML Developer | Full-Stack Developer | Computer Science Engineer
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Artificial+Intelligence;Full+Stack+Development;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Artificial+Intelligence;Full+Stack+Development;Turning+Ideas+Into+Reality" alt="Typing Animation" />
 </p>
 
 <p align="center">
@@ -29,34 +30,34 @@ I'm a Computer Science Engineering student passionate about building intelligent
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Programming Languages" />
 </p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="Frontend Technologies" />
 </p>
 
-### Backend Development
+### ⚙️ Backend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask" alt="Backend Technologies" />
 </p>
 
-### AI / Machine Learning
+### 🤖 AI / Machine Learning
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="AI and Machine Learning" />
 </p>
 
-### Database & Tools
+### 🗄️ Database & Developer Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux" alt="Tools and Technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux" alt="Developer Tools" />
 </p>
 
 ---
@@ -96,10 +97,18 @@ A data-driven product decision platform designed to help businesses analyze info
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 My GitHub Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"
+      width="100%" />
+  </picture>
 </p>
 
 ---
