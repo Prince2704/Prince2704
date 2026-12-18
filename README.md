@@ -27,25 +27,33 @@ I'm a Computer Science Engineering student passionate about building intelligent
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js](https://skillicons.dev/icons?i=python,java,c,cpp,js)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js](https://skillicons.dev/icons?i=python,java,c,cpp,js)" alt="Programming Languages" />
+\</p>
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" alt="Frontend Technologies" />
 \</p>
 
 ### Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,flask](https://skillicons.dev/icons?i=nodejs,fastapi,flask)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,flask](https://skillicons.dev/icons?i=nodejs,fastapi,flask)" alt="Backend Technologies" />
+\</p>
 
 ### AI / Machine Learning
 
-\<p> \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" alt="AI and Machine Learning" />
+\</p>
 
 ### Database & Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux](https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux](https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,vscode,linux)" alt="Tools and Technologies" />
+\</p>
 
 ---
 
@@ -74,12 +82,12 @@ A data-driven product decision platform designed to help businesses analyze info
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
 \</p>
 
 \<p align="center">
-&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
 \</p>
 
 ---
@@ -96,17 +104,17 @@ A data-driven product decision platform designed to help businesses analyze info
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
 &#x20; \</a>
 \</p>
 
 ---
 
 \<p align="center">
-&#x20; \### 💡 "Great things are built one line of code at a time."
-&#x20; \<br/>
-&#x20; \*\*Thanks for visiting my profile!\*\*
+&#x20; \<b>💡 Great things are built one line of code at a time.\</b>
+&#x20; \<br/>\<br/>
+&#x20; Thanks for visiting my profile! ⭐
 \</p>
